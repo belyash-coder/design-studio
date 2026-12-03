@@ -1,22 +1,22 @@
 {
-  "title": "Forma · Главный экран / 03",
+  "title": "Forma · Главный экран / 04",
   "concepts": [
     {
       "title": "A · Field Manual",
-      "url": "forma-quiet.html?v=03",
+      "url": "forma-quiet-04.html",
       "background": "#eeeee5"
     },
     {
       "title": "B · Kinetic",
-      "url": "forma-performance.html?v=03",
+      "url": "forma-performance-04.html",
       "background": "#e9e9ee"
     },
     {
       "title": "C · Companion",
-      "url": "forma-journal.html?v=03",
+      "url": "forma-journal-04.html",
       "background": "#f4f1ed"
     }
   ],
   "states": [],
-  "approvalVersion": "03"
+  "approvalVersion": "04"
 }
