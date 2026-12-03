@@ -1,0 +1,21 @@
+{
+  "title": "Forma · Главный экран",
+  "concepts": [
+    {
+      "title": "A · Quiet Strength",
+      "url": "forma-quiet.html",
+      "background": "#f4f3ed"
+    },
+    {
+      "title": "B · Performance",
+      "url": "forma-performance.html",
+      "background": "#141719"
+    },
+    {
+      "title": "C · Training Journal",
+      "url": "forma-journal.html",
+      "background": "#f7f0e5"
+    }
+  ],
+  "states": []
+}
