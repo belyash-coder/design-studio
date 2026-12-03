@@ -1,0 +1,13 @@
+[
+  {
+    "id": "sonolith",
+    "title": "Sonolith",
+    "description": "Музыка, локальная библиотека, поиск и плеер",
+    "url": "sonolith.html",
+    "version": "0.5",
+    "concepts": 3,
+    "platform": "Mobile",
+    "status": "Доступен",
+    "accent": "#b0aa83"
+  }
+]
