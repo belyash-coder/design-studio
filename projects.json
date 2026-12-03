@@ -9,5 +9,16 @@
     "platform": "Mobile",
     "status": "Доступен",
     "accent": "#b0aa83"
+  },
+  {
+    "id": "forma",
+    "title": "Forma",
+    "description": "Главный экран · три дизайн-направления",
+    "url": "workspace.html?project=forma",
+    "version": "0.1",
+    "concepts": 3,
+    "platform": "Mobile",
+    "status": "Концепции",
+    "accent": "#335a44"
   }
 ]
