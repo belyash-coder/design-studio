@@ -23,11 +23,17 @@
     "title": "Forma",
     "versions": [
       {
-        "version": "0.9",
+        "version": "0.10",
         "url": "workspace.html?project=forma",
         "date": "2026-12-03",
-        "note": "Уточнение варианта «Фокус» под мобильный экран",
+        "note": "«Фокус» использует высоту экрана для списка упражнений",
         "current": true
+      },
+      {
+        "version": "0.9",
+        "url": "workspace.html?project=forma-09",
+        "date": "2026-12-03",
+        "note": "Уточнение варианта «Фокус» под мобильный экран"
       },
       {
         "version": "0.8",
