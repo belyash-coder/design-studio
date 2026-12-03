@@ -9,16 +9,5 @@
     "platform": "Mobile",
     "status": "Доступен",
     "accent": "#b0aa83"
-  },
-  {
-    "id": "forma",
-    "title": "Forma",
-    "description": "Демо тренера · проверка универсальной оболочки",
-    "url": "workspace.html?project=forma",
-    "version": "0.1",
-    "concepts": 3,
-    "platform": "Mobile",
-    "status": "Демо",
-    "accent": "#375d44"
   }
 ]
