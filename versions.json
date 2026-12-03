@@ -23,11 +23,17 @@
     "title": "Forma",
     "versions": [
       {
-        "version": "0.6",
+        "version": "0.7",
         "url": "workspace.html?project=forma",
         "date": "2026-12-03",
-        "note": "Партитура, Афиша и Регистр · три интерактивных главных экрана",
+        "note": "Спокойная редакция трёх концепций",
         "current": true
+      },
+      {
+        "version": "0.6",
+        "url": "workspace.html?project=forma-06",
+        "date": "2026-12-03",
+        "note": "Партитура, Афиша и Регистр · три интерактивных главных экрана"
       },
       {
         "version": "0.5",

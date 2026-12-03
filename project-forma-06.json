@@ -1,0 +1,22 @@
+{
+  "title": "Forma · Сегодня / 06",
+  "concepts": [
+    {
+      "title": "A · Партитура",
+      "url": "forma-partitura-06.html",
+      "background": "#f4f2ff"
+    },
+    {
+      "title": "B · Афиша",
+      "url": "forma-afisha-06.html",
+      "background": "#171715"
+    },
+    {
+      "title": "C · Регистр",
+      "url": "forma-registr-06.html",
+      "background": "#f5f0e2"
+    }
+  ],
+  "states": [],
+  "approvalVersion": "06"
+}
