@@ -13,9 +13,9 @@
   {
     "id": "forma",
     "title": "Forma",
-    "description": "Главный экран · Field Manual, Kinetic, Companion",
+    "description": "Главный экран · Axis, Object, Fold",
     "url": "workspace.html?project=forma",
-    "version": "0.3",
+    "version": "0.5",
     "concepts": 3,
     "platform": "Mobile",
     "status": "Концепции",
