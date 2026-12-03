@@ -13,9 +13,9 @@
   {
     "id": "forma",
     "title": "Forma",
-    "description": "Сегодня · Партитура, Афиша, Регистр",
+    "description": "Сегодня · Фокус, Неделя, Сессия",
     "url": "workspace.html?project=forma",
-    "version": "0.7",
+    "version": "0.8",
     "concepts": 3,
     "platform": "Mobile",
     "status": "Концепции",

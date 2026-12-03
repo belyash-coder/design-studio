@@ -23,11 +23,17 @@
     "title": "Forma",
     "versions": [
       {
-        "version": "0.7",
+        "version": "0.8",
         "url": "workspace.html?project=forma",
         "date": "2026-12-03",
-        "note": "Спокойная редакция трёх концепций",
+        "note": "Графитовая серия по референсу · три композиции экрана «Сегодня»",
         "current": true
+      },
+      {
+        "version": "0.7",
+        "url": "workspace.html?project=forma-07",
+        "date": "2026-12-03",
+        "note": "Спокойная редакция трёх концепций"
       },
       {
         "version": "0.6",

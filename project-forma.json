@@ -1,22 +1,22 @@
 {
-  "title": "Forma · Сегодня / 07",
+  "title": "Forma · Сегодня / 08",
   "concepts": [
     {
-      "title": "A · Партитура",
-      "url": "forma-partitura-07.html",
-      "background": "#f8f7fa"
+      "title": "A · Фокус",
+      "url": "forma-focus-08.html",
+      "background": "#17191a"
     },
     {
-      "title": "B · Афиша",
-      "url": "forma-afisha-07.html",
-      "background": "#2b332d"
+      "title": "B · Неделя",
+      "url": "forma-week-08.html",
+      "background": "#15191d"
     },
     {
-      "title": "C · Регистр",
-      "url": "forma-registr-07.html",
-      "background": "#f6f3e9"
+      "title": "C · Сессия",
+      "url": "forma-session-08.html",
+      "background": "#1b1a18"
     }
   ],
   "states": [],
-  "approvalVersion": "07"
+  "approvalVersion": "08"
 }
