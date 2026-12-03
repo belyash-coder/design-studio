@@ -1,0 +1,21 @@
+[
+  {
+    "id": "sonolith",
+    "title": "Sonolith",
+    "versions": [
+      {
+        "version": "0.8",
+        "url": "sonolith.html",
+        "date": "2026-12-03",
+        "note": "Текущая версия: экспорт отдельной концепции и история",
+        "current": true
+      },
+      {
+        "version": "0.6",
+        "url": "sonolith-v06.html",
+        "date": "2026-12-03",
+        "note": "Снимок до обновления экспорта"
+      }
+    ]
+  }
+]
