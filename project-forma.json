@@ -1,22 +1,22 @@
 {
-  "title": "Forma · Главный экран / 02",
+  "title": "Forma · Главный экран / 03",
   "concepts": [
     {
-      "title": "A · Native",
-      "url": "forma-quiet.html?v=02",
-      "background": "#f4f6fa"
+      "title": "A · Field Manual",
+      "url": "forma-quiet.html?v=03",
+      "background": "#eeeee5"
     },
     {
-      "title": "B · Athletic",
-      "url": "forma-performance.html?v=02",
-      "background": "#131614"
+      "title": "B · Kinetic",
+      "url": "forma-performance.html?v=03",
+      "background": "#e9e9ee"
     },
     {
-      "title": "C · Personal",
-      "url": "forma-journal.html?v=02",
-      "background": "#f7f7f2"
+      "title": "C · Companion",
+      "url": "forma-journal.html?v=03",
+      "background": "#f4f1ed"
     }
   ],
   "states": [],
-  "approvalVersion": "02"
+  "approvalVersion": "03"
 }
