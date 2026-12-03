@@ -13,9 +13,9 @@
   {
     "id": "forma",
     "title": "Forma",
-    "description": "Главный экран · Axis, Object, Fold",
+    "description": "Сегодня · Партитура, Афиша, Регистр",
     "url": "workspace.html?project=forma",
-    "version": "0.5",
+    "version": "0.6",
     "concepts": 3,
     "platform": "Mobile",
     "status": "Концепции",

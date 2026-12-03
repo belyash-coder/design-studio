@@ -17,5 +17,24 @@
         "note": "Снимок до обновления экспорта"
       }
     ]
+  },
+  {
+    "id": "forma",
+    "title": "Forma",
+    "versions": [
+      {
+        "version": "0.6",
+        "url": "workspace.html?project=forma",
+        "date": "2026-12-03",
+        "note": "Партитура, Афиша и Регистр · три интерактивных главных экрана",
+        "current": true
+      },
+      {
+        "version": "0.5",
+        "url": "workspace.html?project=forma-05",
+        "date": "2026-12-03",
+        "note": "Axis, Object и Fold"
+      }
+    ]
   }
 ]

@@ -1,22 +1,22 @@
 {
-  "title": "Forma · Главный экран / 05",
+  "title": "Forma · Сегодня / 06",
   "concepts": [
     {
-      "title": "A · Axis",
-      "url": "forma-axis-05.html",
-      "background": "#e9edf0"
+      "title": "A · Партитура",
+      "url": "forma-partitura-06.html",
+      "background": "#f4f2ff"
     },
     {
-      "title": "B · Object",
-      "url": "forma-object-05.html",
-      "background": "#191921"
+      "title": "B · Афиша",
+      "url": "forma-afisha-06.html",
+      "background": "#171715"
     },
     {
-      "title": "C · Fold",
-      "url": "forma-fold-05.html",
-      "background": "#f9f8f2"
+      "title": "C · Регистр",
+      "url": "forma-registr-06.html",
+      "background": "#f5f0e2"
     }
   ],
   "states": [],
-  "approvalVersion": "05"
+  "approvalVersion": "06"
 }
