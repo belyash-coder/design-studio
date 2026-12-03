@@ -13,9 +13,9 @@
   {
     "id": "forma",
     "title": "Forma",
-    "description": "Главный экран · Native, Athletic, Personal",
+    "description": "Главный экран · Field Manual, Kinetic, Companion",
     "url": "workspace.html?project=forma",
-    "version": "0.2",
+    "version": "0.3",
     "concepts": 3,
     "platform": "Mobile",
     "status": "Концепции",
