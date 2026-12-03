@@ -13,9 +13,9 @@
   {
     "id": "forma",
     "title": "Forma",
-    "description": "Главный экран · три дизайн-направления",
+    "description": "Главный экран · Native, Athletic, Personal",
     "url": "workspace.html?project=forma",
-    "version": "0.1",
+    "version": "0.2",
     "concepts": 3,
     "platform": "Mobile",
     "status": "Концепции",
