@@ -23,11 +23,17 @@
     "title": "Forma",
     "versions": [
       {
-        "version": "0.8",
+        "version": "0.9",
         "url": "workspace.html?project=forma",
         "date": "2026-12-03",
-        "note": "Графитовая серия по референсу · три композиции экрана «Сегодня»",
+        "note": "Уточнение варианта «Фокус» под мобильный экран",
         "current": true
+      },
+      {
+        "version": "0.8",
+        "url": "workspace.html?project=forma-08",
+        "date": "2026-12-03",
+        "note": "Графитовая серия по референсу · три композиции экрана «Сегодня»"
       },
       {
         "version": "0.7",

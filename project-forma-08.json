@@ -1,0 +1,22 @@
+{
+  "title": "Forma · Сегодня / 08",
+  "concepts": [
+    {
+      "title": "A · Фокус",
+      "url": "forma-focus-08.html",
+      "background": "#17191a"
+    },
+    {
+      "title": "B · Неделя",
+      "url": "forma-week-08.html",
+      "background": "#15191d"
+    },
+    {
+      "title": "C · Сессия",
+      "url": "forma-session-08.html",
+      "background": "#1b1a18"
+    }
+  ],
+  "states": [],
+  "approvalVersion": "08"
+}
